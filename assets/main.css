@@ -1,0 +1,116 @@
+* {
+	font-family: Calibri;
+}
+
+table.summary { 
+	padding: 10px;
+	border-spacing: 10px;
+	border-collapse: collapse;
+	border: 1px solid black;	
+	border-bottom:  solid 1px black;
+	margin-left: 10px;
+}
+	
+table.summary th {
+	background-color: #92D050;
+	border-right: solid 1px black; 
+	border-left: solid 1px black;
+	border-bottom: solid 1px black;
+	border-top:  solid 1px black;
+}
+	
+table.summary tr { 
+	border: none;
+	background-color: #DFF1CB;
+	padding: 10px;
+}
+
+table.summary tr.warning {
+	background-color: #ff726e;
+}
+
+table.summary tr.headsup {
+	background-color: #ffb66e;
+}
+
+table.summary td {
+	border-right: solid 1px black; 
+	border-left: solid 1px black;
+}
+
+div.warningnote {
+	margin-top: 10px;
+	color: #000000;
+	font-weight: bold;
+}
+
+div.warningnote span {
+	margin-top: 10px;
+	background-color: #Fa726E;
+	color: #000000;
+	font-weight: bold;
+}
+
+
+div.headsup {
+	margin-top: 10px;
+	color: #ffb66e;
+	font-weight: bold;
+}
+
+div.headsupnote {
+	margin-top: 10px;
+	color: #000000;
+	font-weight: bold;
+}
+
+div.headsupnote span {
+	color: #000000;
+	font-weight: bold;
+}
+
+div.notenormal {
+	font-weight: normal;
+}
+
+notenormal {
+	font-weight: normal;
+}
+
+.importantnote {
+	color: #FF3333;
+	font-weight: bold;
+}
+
+h1 {
+	background-color: #92D050;
+	border: 1px solid black;
+	margin-left: 10px;
+}
+
+h2 {
+	background-color: #92D050;
+	border: 1px solid black;
+	margin-left: 10px;
+}
+
+h3 {
+	background-color: #92D050;
+	border: 1px solid black;
+	margin-left: 10px;
+}
+
+.disabled {
+	font-style: italic;
+}
+
+.backupsummaryhighlight {
+	color: #FFFFFF;
+	font-weight: bold;
+	font-style: italic;
+}
+
+small {
+	font-size: 90%;
+	font-style: italic;
+}
